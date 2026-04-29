@@ -35,6 +35,7 @@
 - [🔍 RAG (Retrieval Augmented Generation)](#15-rag-retrieval-augmented-generation)
 - [💾 Vector Databases](#16-vector-databases)
 - [🤝 Agentic AI](#17-agentic-ai)
+- [🧪 Harness Engineering](#harness-engineering)
 - [📈 LangGraph & Advanced Agents](#18-langgraph--advanced-agents)
 - [🌐 Model Context Protocol (MCP)](#19-model-context-protocol-mcp)
 - [🚀 Fine-tuning](#20-fine-tuning)
@@ -1051,6 +1052,57 @@
 | **Research Assistant Agent** | AI agent that can search web, summarize, and synthesize information | LangChain, Tavily/SerpAPI, OpenAI           |
 | **Code Review Agent**        | Agent that reviews code, suggests improvements, runs tests          | GitHub API, LangChain, code execution tools |
 | **Multi-Agent Workflow**     | Multiple agents collaborating on complex tasks                      | CrewAI, AutoGen, LangChain                  |
+
+---
+
+## 🧪 **Harness Engineering**
+
+Harness Engineering is the practice of building reliable test harnesses, eval loops, observability, and guardrails around AI agents so they can be shipped safely. Use this section after learning agents, LangGraph, MCP, and LLMOps.
+
+<table>
+<tr>
+<th width="10%">S.No</th>
+<th width="20%">Topic</th>
+<th width="30%">Description</th>
+<th width="40%">Resources</th>
+</tr>
+<tr>
+<td align="center"><b>HE-1</b></td>
+<td><b>Harness Engineering Fundamentals</b></td>
+<td>AI system harnesses, eval suites, test environments, feedback loops, reliability workflows</td>
+<td>
+
+**🌍 English:**
+
+- [Awesome Harness Engineering](https://github.com/walkinglabs/awesome-harness-engineering)
+- [Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering)
+
+</td>
+</tr>
+<tr>
+<td align="center"><b>HE-2</b></td>
+<td><b>Practical Learning Path</b></td>
+<td>Build small harnesses for prompts, tools, RAG, agents, regression tests, and production monitoring</td>
+<td>
+
+**Suggested practice:**
+
+- Create eval datasets for agent tasks
+- Run deterministic regression tests before changing prompts or tools
+- Track failures, latency, cost, and tool-call accuracy
+- Add CI checks for critical AI workflows
+
+</td>
+</tr>
+</table>
+
+### 🛠 **Harness Engineering Projects**
+
+| Project | Description | Tech Stack |
+| ------- | ----------- | ---------- |
+| **Prompt Regression Harness** | Test prompt changes against fixed examples before shipping | Python, pytest, LLM API |
+| **RAG Evaluation Harness** | Measure retrieval quality, groundedness, and answer consistency | LangChain/LlamaIndex, vector DB, eval dataset |
+| **Agent Tool-Use Harness** | Validate tool calls, retries, failures, and final answers for agents | LangGraph, pytest, mock APIs |
 
 ---
 
